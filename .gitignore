@@ -1,0 +1,4 @@
+node_modules/
+.env
+credentials.env
+test-results/
